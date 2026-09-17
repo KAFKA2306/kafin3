@@ -1,29 +1,6 @@
 {
-  "approval_count": 25264,
+  "approval_count": 25263,
   "approvals": [
-    {
-      "application_number": "075292",
-      "application_type": "ANDA",
-      "approval_date": "2021-09-12",
-      "modality_evidence": [],
-      "omics_modalities": [
-        "unknown"
-      ],
-      "products": [
-        {
-          "active_ingredient": "FLUOXETINE HYDROCHLORIDE",
-          "drug_name": "FLUOXETINE HYDROCHLORIDE",
-          "form": "SOLUTION;ORAL",
-          "product_number": "001",
-          "strength": "EQ 20MG BASE/5ML"
-        }
-      ],
-      "review_priority": "STANDARD",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=075292",
-      "sponsor": "SOLIS PHARMS",
-      "submission_number": "20",
-      "submission_type": "SUPPL"
-    },
     {
       "application_number": "017116",
       "application_type": "NDA",
