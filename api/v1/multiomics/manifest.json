@@ -1,31 +1,31 @@
 {
   "files": {
     "clinical-trials.json": {
-      "bytes": 2744944,
-      "sha256": "665f3e5cc61bb3977fdc2fe3cacfe19003a7eb56c8d3e6cab696674d8ee16bb1"
+      "bytes": 2752106,
+      "sha256": "135f4a7b019a324f304c3af430816014b512e099fef72ba5a4d5c214ab20bf2c"
     },
     "fda-approvals.json": {
-      "bytes": 25701627,
-      "sha256": "f185c541a21ddf240c6c93eba4f67deb86fa1af36190020c35687908a7339ede"
+      "bytes": 25691739,
+      "sha256": "9532ca68cd333270eebeff6c7e33f0b298f385c818a6d6cfe125a6bca8673e7c"
     },
     "index.json": {
       "bytes": 239,
-      "sha256": "93cc46d101de7b034411b16b014335364fa5a4902168a86b90783c7329bbc1e2"
+      "sha256": "3220f20a28a32b6793e3500df99df73c8de8107b45f7f34e7cabd770e7833f46"
     },
     "sequencing-costs.json": {
       "bytes": 20310,
       "sha256": "40aa41a6a5f765ea98d242773423a7a9a4a4867e1abfe869dd4c61244019f89f"
     }
   },
-  "retrieved_at": "2026-12-03T16:43:42.769313+00:00",
+  "retrieved_at": "2026-12-04T22:05:20.396645+00:00",
   "schema_version": 1,
   "sources": {
     "clinical_trials_version": {
-      "sha256": "61c896a7b2cbb0c759eb04ce448d4336b0feb576a16510df3f7ab1a673de43a3",
+      "sha256": "1db702828553898d85af223ab1a4ff055d5c69bcf09b7fda88ae8a75b28b51c7",
       "url": "https://clinicaltrials.gov/api/v2/version"
     },
     "drugs_at_fda": {
-      "sha256": "fa90ce9205ac99c2cfa3c395fcb8839f6e4478c65d531da33b60956086beb549",
+      "sha256": "a56209d9f824d4468af662a725302a1e1f3d4f826d875f2cad1194243bd2e203",
       "url": "https://www.fda.gov/media/89850/download?attachment="
     },
     "nhgri": {
