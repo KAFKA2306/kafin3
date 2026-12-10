@@ -8,16 +8,16 @@
       "multiomics": 137,
       "proteomics": 188,
       "transcriptomics": 115,
-      "unknown": 1915
+      "unknown": 1916
     },
-    "study_count": 2666
+    "study_count": 2667
   },
   "fda_approvals": {
-    "approval_count": 25341,
+    "approval_count": 25358,
     "coverage_years": 5,
     "source_url": "https://www.fda.gov/media/89850/download?attachment="
   },
-  "retrieved_at": "2026-12-08T10:00:05",
+  "retrieved_at": "2026-12-09T10:00:05",
   "schema_version": 1,
   "sequencing_costs": {
     "first_observation_date": "2001-09-30",
