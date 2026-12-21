@@ -1,23 +1,23 @@
 {
   "clinical_trials": {
     "coverage_years": 5,
-    "first_study_posted": "2021-12-15",
-    "last_study_posted": "2026-12-18",
+    "first_study_posted": "2021-12-17",
+    "last_study_posted": "2026-12-21",
     "modality_counts": {
       "genomics": 416,
       "multiomics": 137,
       "proteomics": 188,
       "transcriptomics": 117,
-      "unknown": 1930
+      "unknown": 1926
     },
-    "study_count": 2687
+    "study_count": 2683
   },
   "fda_approvals": {
-    "approval_count": 25366,
+    "approval_count": 25349,
     "coverage_years": 5,
     "source_url": "https://www.fda.gov/media/89850/download?attachment="
   },
-  "retrieved_at": "2026-12-18T10:00:05",
+  "retrieved_at": "2026-12-21T10:00:04",
   "schema_version": 1,
   "sequencing_costs": {
     "first_observation_date": "2001-09-30",
