@@ -1,36 +1,6 @@
 {
-  "approval_count": 25349,
+  "approval_count": 25348,
   "approvals": [
-    {
-      "application_number": "206947",
-      "application_type": "NDA",
-      "approval_date": "2021-12-19",
-      "modality_evidence": [],
-      "omics_modalities": [
-        "unknown"
-      ],
-      "products": [
-        {
-          "active_ingredient": "LENVATINIB MESYLATE",
-          "drug_name": "LENVIMA",
-          "form": "CAPSULE;ORAL",
-          "product_number": "001",
-          "strength": "EQ 4MG BASE"
-        },
-        {
-          "active_ingredient": "LENVATINIB MESYLATE",
-          "drug_name": "LENVIMA",
-          "form": "CAPSULE;ORAL",
-          "product_number": "002",
-          "strength": "EQ 10MG BASE"
-        }
-      ],
-      "review_priority": "STANDARD",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206947",
-      "sponsor": "EISAI INC",
-      "submission_number": "21",
-      "submission_type": "SUPPL"
-    },
     {
       "application_number": "020080",
       "application_type": "NDA",
