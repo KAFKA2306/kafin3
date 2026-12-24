@@ -2,22 +2,22 @@
   "files": {
     "clinical-trials.json": {
       "bytes": 2772391,
-      "sha256": "04a4f350c0762811c790dd2ed6dcd623200a2c10869b03daea6a036c9cb1ad53"
+      "sha256": "37ed9413bccb0670d7893895ead14aec39636e55a256bd5830acd5273ab59d5c"
     },
     "fda-approvals.json": {
-      "bytes": 25674756,
-      "sha256": "f6c48379d86a0c71f16df8e136ded8442fb6afc5b2fe43ffe49a388890b91ca7"
+      "bytes": 25673841,
+      "sha256": "4912ca894c93fefa9cf4fd53535895287c0322162c56ea41d582e477dea2ae77"
     },
     "index.json": {
       "bytes": 239,
-      "sha256": "4355c33d2a8399ee54c613409d08b32b7fba282f5faf975ec3687a75f970934b"
+      "sha256": "9faddf36e688b1983054c9578c1e40a7ebe6e62b7cf5ed79d47b7e61d68b5ede"
     },
     "sequencing-costs.json": {
       "bytes": 20310,
       "sha256": "40aa41a6a5f765ea98d242773423a7a9a4a4867e1abfe869dd4c61244019f89f"
     }
   },
-  "retrieved_at": "2026-12-22T20:28:46.329161+00:00",
+  "retrieved_at": "2026-12-24T20:06:04.394525+00:00",
   "schema_version": 1,
   "sources": {
     "clinical_trials_version": {
