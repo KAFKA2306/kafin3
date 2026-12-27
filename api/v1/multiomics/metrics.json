@@ -1,7 +1,7 @@
 {
   "observations": [
     {
-      "as_of": "2026-08-19",
+      "as_of": "2026-12-22",
       "geography": "global registry",
       "metric": "clinical_trial_count",
       "period": "5-year coverage",
@@ -10,10 +10,10 @@
       "qualifier": "registered studies; trial registration is not a trial result or approval",
       "source_url": "https://clinicaltrials.gov/api/v2/version",
       "unit": "studies",
-      "value": 2570
+      "value": 2685
     },
     {
-      "as_of": "2026-08-19",
+      "as_of": "2026-12-22",
       "geography": "global registry",
       "metric": "multiomics_trial_count",
       "period": "5-year coverage",
@@ -22,10 +22,10 @@
       "qualifier": "only explicitly classified modality records; unknown is not inferred",
       "source_url": "https://clinicaltrials.gov/api/v2/version",
       "unit": "studies",
-      "value": 128
+      "value": 137
     },
     {
-      "as_of": "2026-08-19",
+      "as_of": "2026-12-22",
       "geography": "United States",
       "metric": "fda_approval_count",
       "period": "5-year coverage",
@@ -34,7 +34,7 @@
       "qualifier": "official approval records; not company press-release claims",
       "source_url": "https://www.fda.gov/media/89850/download?attachment=",
       "unit": "approval records",
-      "value": 25318
+      "value": 25333
     },
     {
       "as_of": "2022-05-31",
