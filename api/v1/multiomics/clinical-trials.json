@@ -4,15 +4,15 @@
     "dataTimestamp": "2026-12-22T10:00:05"
   },
   "coverage_years": 5,
-  "cutoff_date": "2021-12-21",
-  "first_study_posted": "2021-12-21",
+  "cutoff_date": "2021-12-23",
+  "first_study_posted": "2021-12-27",
   "last_study_posted": "2026-12-22",
   "modality_counts": {
     "genomics": 416,
     "multiomics": 137,
     "proteomics": 189,
     "transcriptomics": 117,
-    "unknown": 1927
+    "unknown": 1924
   },
   "query": "genomics OR transcriptomics OR proteomics OR multiomics",
   "schema_version": 1,
@@ -20132,39 +20132,6 @@
       "title": "A.I and Machine Learning Based Risk Prediction Model to Improve the Clinical Management of Endometrial Cancer."
     },
     {
-      "completion_date": "2022-04-29",
-      "conditions": [
-        "Dementia",
-        "Mild Cognitive Impairment",
-        "Subjective Cognitive Impairment",
-        "Pre-dementia",
-        "Dementia Prevention"
-      ],
-      "enrollment": 20,
-      "enrollment_type": "ACTUAL",
-      "interventions": [
-        {
-          "name": "Brain Health PRO",
-          "type": "BEHAVIORAL"
-        }
-      ],
-      "last_update_posted": "2026-01-16",
-      "lead_sponsor": "Baycrest",
-      "modality_evidence": [],
-      "nct_id": "NCT05167045",
-      "omics_modalities": [
-        "unknown"
-      ],
-      "phases": [],
-      "primary_completion_date": "2022-04-29",
-      "sponsor_class": "OTHER",
-      "start_date": "2021-11-15",
-      "status": "COMPLETED",
-      "study_first_posted": "2021-12-22",
-      "study_type": "OBSERVATIONAL",
-      "title": "A Pilot Study for the Brain Health Support Program"
-    },
-    {
       "completion_date": "2024-01-01",
       "conditions": [
         "Genetic Diseases"
@@ -34723,31 +34690,6 @@
       "study_first_posted": "2025-11-25",
       "study_type": "OBSERVATIONAL",
       "title": "Prospective Cohort Control Study on Changes in Gut Microbiota in Ischemic Stroke"
-    },
-    {
-      "completion_date": "2022-11-15",
-      "conditions": [
-        "Acute Myeloid Leukemia",
-        "Acute Lymphoid Leukemia"
-      ],
-      "enrollment": 589,
-      "enrollment_type": "ACTUAL",
-      "interventions": [],
-      "last_update_posted": "2025-03-25",
-      "lead_sponsor": "Pfizer",
-      "modality_evidence": [],
-      "nct_id": "NCT05166135",
-      "omics_modalities": [
-        "unknown"
-      ],
-      "phases": [],
-      "primary_completion_date": "2022-11-15",
-      "sponsor_class": "INDUSTRY",
-      "start_date": "2021-12-10",
-      "status": "COMPLETED",
-      "study_first_posted": "2021-12-21",
-      "study_type": "OBSERVATIONAL",
-      "title": "Latin American Real-world Study in Acute Leukemia"
     },
     {
       "completion_date": "2027-12-31",
@@ -92166,42 +92108,6 @@
       "title": "A Study to Characterize Encorafenib Plus Cetuximab as Rechallenge Treatment for BRAF V600E-mutant Metastatic Colorectal Cancer Patients After Previous Therapy With BRAF Inhibitors-based Combinations"
     },
     {
-      "completion_date": "2024-01-01",
-      "conditions": [
-        "Type 2 Diabetes",
-        "Cardiovascular Diseases"
-      ],
-      "enrollment": 350,
-      "enrollment_type": "ACTUAL",
-      "interventions": [
-        {
-          "name": "Informed of results from SomaSignal Cardiovascular Risk Test in Type 2 Diabetes (CVD-T2D)",
-          "type": "BEHAVIORAL"
-        },
-        {
-          "name": "Not informed of results from SomaSignal Cardiovascular Risk Test in Type 2 Diabetes (CVD-T2D)",
-          "type": "BEHAVIORAL"
-        }
-      ],
-      "last_update_posted": "2025-03-20",
-      "lead_sponsor": "University of Colorado, Denver",
-      "modality_evidence": [],
-      "nct_id": "NCT05166382",
-      "omics_modalities": [
-        "unknown"
-      ],
-      "phases": [
-        "NA"
-      ],
-      "primary_completion_date": "2024-01-01",
-      "sponsor_class": "OTHER",
-      "start_date": "2022-01-01",
-      "status": "COMPLETED",
-      "study_first_posted": "2021-12-21",
-      "study_type": "INTERVENTIONAL",
-      "title": "Impact of SomaSignal Tests on the Choice of Glucose-lowering Medications"
-    },
-    {
       "completion_date": "2023-06-26",
       "conditions": [
         "Heart Disease"
@@ -94668,7 +94574,7 @@
       "title": "Respiratory Microbioma and Respiratory Complications After Hematopoietic Stem Cell Transplantion"
     }
   ],
-  "study_count": 2685,
+  "study_count": 2682,
   "version_source": {
     "sha256": "54aa40162bf6f9f2efcd7ee7997e18ba7c1f00fa207ebd79613b28118fc7d80e",
     "url": "https://clinicaltrials.gov/api/v2/version"
